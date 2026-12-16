@@ -1,0 +1,9 @@
+Debug/
+out/
+*.o
+*.d
+*.elf
+*.axf
+*.bin
+*.map
+*.log
